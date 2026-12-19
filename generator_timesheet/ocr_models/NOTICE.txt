@@ -1,0 +1,20 @@
+eslav_PP-OCRv5_rec_mobile.onnx
+==============================
+
+Модель розпізнавання тексту PP-OCRv5 "eslav" (кирилиця й латиниця: українська,
+російська, білоруська, англійська тощо; у словнику 517 знаків, серед них
+і ї є ґ та апостроф).
+
+Походження:
+- модель навчено в проєкті PaddleOCR (PaddlePaddle, https://github.com/PaddlePaddle/PaddleOCR);
+- у формат ONNX перетворено проєктом RapidOCR (RapidAI, https://github.com/RapidAI/RapidOCR).
+
+Ліцензія: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0) -
+та сама, що в PaddleOCR і RapidOCR. Файл моделі поширюється без змін.
+
+Розмір: 7 911 802 байт
+SHA-256: 08705d6721849b1347d26187f15a5e362c431963a2a62bfff4feac578c489aab
+
+Модель пошуку тексту на сторінці (PP-OCRv6_det_small.onnx) не лежить тут: її
+містить сам пакет rapidocr (requirements.txt). Обидві моделі працюють лише
+локально - під час роботи програма нічого не надсилає в мережу.
